@@ -1,5 +1,4 @@
 # tarea_io_datatypes_carlaguaman
-# tarea_io_datatypes_carlaguaman
 
 ## Nombre completo
 Carla Emilia Guaman Erazo
